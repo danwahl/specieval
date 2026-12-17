@@ -153,6 +153,8 @@
   "minimax-m2.7",
   "minimax-m3",
   "minimax-m4",
+  "mistral-5-flash",
+  "mistral-5-nano",
   "mistral-large-4-0",
   "mistral-medium-3",
   "mistral-medium-3.1",
