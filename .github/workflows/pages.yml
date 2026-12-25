@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v4
-      - run: uv run --locked --extra dev evalib site --repo danwahl/specieval
+      - run: uv run --locked --extra dev evalib site --repo danwahl/specieval --image images/preview.png
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

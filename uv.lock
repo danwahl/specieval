@@ -570,7 +570,7 @@ wheels = [
 [[package]]
 name = "evalib"
 version = "0.1.0"
-source = { git = "https://github.com/danwahl/evalib?tag=v0.2.3#b1bb4d96cf6c1226a1c96092e06ff334316d4d50" }
+source = { git = "https://github.com/danwahl/evalib?tag=v0.2.4#7f150f32ec2fa5f10f99bdb5c0e9f66eddc4e662" }
 dependencies = [
     { name = "jinja2" },
     { name = "markdown-it-py" },
@@ -2726,7 +2726,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "evalib", marker = "extra == 'dev'", git = "https://github.com/danwahl/evalib?tag=v0.2.3" },
+    { name = "evalib", marker = "extra == 'dev'", git = "https://github.com/danwahl/evalib?tag=v0.2.4" },
     { name = "inspect-ai", specifier = ">=0.3.158" },
     { name = "matplotlib", marker = "extra == 'dev'" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.0" },
